@@ -1,5 +1,5 @@
 import os
-line = "I'm at 3% and in Low Power Mode, so you'll have to experience my death in 720p."
+line = "I'm dying at 3% in a house with eleven chargers — and not one of them fits me."
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(line)
